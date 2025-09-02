@@ -1,0 +1,2 @@
+I don't understand how to access the code from the lib
+it doesn't recognise day1.ml, is it because it's not a module? I thought files were automatically modules
